@@ -1,0 +1,22 @@
+{
+  "name": "biblioteca-jogos-backend",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "@supabase/supabase-js": "^2.119.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "helmet": "^8.3.0",
+    "express-rate-limit": "^8.7.5",
+    "zod": "^4.6.7"
+  }
+}
